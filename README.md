@@ -2,7 +2,7 @@
 
 **Programa de Alta Especialización en Ingeniería de Datos e IA en la Nube · Módulo 0**
 
-Autor/a: _escribe aquí tu nombre_
+Autor/a: Franco Castillo
 
 ## ¿Qué hace este repositorio?
 Toma el archivo diario de transacciones de un banco (datos ficticios), lo limpia y genera un reporte de montos por ciudad en soles. Ninguna fila se pierde en silencio: las duplicadas y las rechazadas se guardan en archivos aparte, con su motivo.
